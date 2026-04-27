@@ -16,3 +16,93 @@
 @import url('./badges.css');
 @import url('./back-link.css');
 @import url('./footer.css');
+
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  background-color: #fafafa;
+}
+
+#datetime-picker {
+  padding: 10px;
+  font-size: 16px;
+  width: 250px;
+}
+
+button[data-start] {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-left: 10px;
+  border: none;
+  background-color: #4e75ff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[data-start]:disabled {
+  background-color: #cfcfcf;
+  cursor: not-allowed;
+}
+
+.timer {
+  display: flex;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.value {
+  font-size: 48px;
+  font-weight: 600;
+  color: #2e2f42;
+}
+
+.label {
+  font-size: 14px;
+  color: #6c6c6c;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+.snackbar-page {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+.snackbar-page .form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 300px;
+}
+
+.snackbar-page input[type="number"] {
+  margin-top: 5px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.snackbar-page fieldset {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.snackbar-page button {
+  padding: 10px;
+  background-color: #4e75ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.snackbar-page button:hover {
+  background-color: #6c8cff;
+}
